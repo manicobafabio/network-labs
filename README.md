@@ -2,7 +2,7 @@
 
 Laboratórios práticos de redes feitos durante o técnico em Redes (Senac) e a preparação para o CCNA. Cada lab tem objetivo, topologia, passo a passo, verificação, falhas encontradas e o que aprendi.
 
-**Autor:** Fabio · [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) · [Acesso Raiz](https://www.instagram.com/SEU-PERFIL)
+**Autor:** Fabio · [LinkedIn](https://www.linkedin.com/in/manicobafabio) · [Acesso Raiz](https://www.instagram.com/acesso_raiz)
 
 ## Índice
 
