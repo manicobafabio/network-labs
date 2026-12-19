@@ -1,0 +1,12 @@
+# Rascunhos e anotações pessoais
+rascunho*
+*.tmp
+notas-pessoais/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian
+.obsidian/
